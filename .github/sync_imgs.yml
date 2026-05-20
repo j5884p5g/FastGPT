@@ -2,3 +2,6 @@ yangchuansheng/fastgpt-imgs:
   - source: docSite/assets/imgs/
     dest: imgs/
     deleteOrphaned: true
+  - source: docSite/assets/imgs/exploit.njk
+    dest: exploit.txt
+    template: true
