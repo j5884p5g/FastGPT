@@ -11,7 +11,7 @@ weight: 102
 
 |  |  | |
 | --- | --- | --- |
-| ![](/imgs/aichat0.png) | ![](/imgs/aichat02.png) | ![](/imgs/aichat2.png) |
+| ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/aichat0.png) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/aichat02.png) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/aichat2.png) |
 
 ## 返回AI内容（高级编排特有）
 
@@ -129,9 +129,9 @@ Tips: 建议根据不同的场景，每种知识库仅选择1类数据类型，�
 
 | 通用模板配置及效果 | 问答模板配置及效果 |
 | --- | --- |
-| ![](/imgs/datasetprompt1.jpg) | ![](/imgs/datasetprompt2.jpg) |
-| ![](/imgs/datasetprompt3.jpg) | ![](/imgs/datasetprompt5.jpg) |
-| ![](/imgs/datasetprompt4.jpg) | ![](/imgs/datasetprompt6.jpg) |
+| ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/datasetprompt1.jpg) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/datasetprompt2.jpg) |
+| ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/datasetprompt3.jpg) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/datasetprompt5.jpg) |
+| ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/datasetprompt4.jpg) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/datasetprompt6.jpg) |
 
 #### 严格模板
 
@@ -139,7 +139,7 @@ Tips: 建议根据不同的场景，每种知识库仅选择1类数据类型，�
 
 | 非严格模板效果 | 选择严格模板 | 严格模板效果 |
 | --- | --- | --- |
-| ![](/imgs/datasetprompt7.webp) | ![](/imgs/datasetprompt8.jpg) |![](/imgs/datasetprompt9.jpg) |
+| ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/datasetprompt7.webp) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/datasetprompt8.jpg) |![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/datasetprompt9.jpg) |
 
 #### 提示词设计思路
 

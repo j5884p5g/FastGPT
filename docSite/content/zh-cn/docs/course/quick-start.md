@@ -17,7 +17,7 @@ weight: 101
 
 首先我们需要创建一个知识库。
 
-![](/imgs/create-rep.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/create-rep.png)
 
 知识库创建完之后我们需要上传一点内容。
 
@@ -29,26 +29,26 @@ weight: 101
 
 这里，我们选择 QA 拆分，让 AI 自动生成问答，若问答质量不高，可以后期手动修改。
 
-![](/imgs/upload-data.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/upload-data.png)
 
 点击上传后我们需要等待数据处理完成，等到我们上传的文件状态为可用。
 
-![](/imgs/upload-data2.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/upload-data2.png)
 
 ## 应用
 
 点击「应用」按钮来新建一个应用，这里有四个模板，我们选择「知识库 + 对话引导」。
 
-![](/imgs/create-app.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/create-app.png)
 
 应用创建后来再应用详情页找到「知识库」模块，把我们刚刚创建的知识库添加进去。
 
-![](/imgs/create-app2.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/create-app2.png)
 
 添加完知识库后记得点击「保存并预览」，这样我们的应用就和知识库关联起来了。
 
-![](/imgs/create-app3.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/create-app3.png)
 
 然后我们就可以愉快的开始聊天啦。
 
-![](/imgs/create-app4.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/create-app4.png)

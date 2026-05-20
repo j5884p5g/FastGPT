@@ -11,7 +11,7 @@ FastGPT 从 V4 版本开始采用新的交互方式来构建 AI 应用。使用�
 
 [查看视频教程](https://www.bilibili.com/video/BV1is421u7bQ/)
 
-![](/imgs/flow-intro1.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/flow-intro1.png)
 
 ## 什么是节点？
 
@@ -19,7 +19,7 @@ FastGPT 从 V4 版本开始采用新的交互方式来构建 AI 应用。使用�
 
 如下图，这是一个最简单的 AI 对话。它由用流程开始和 AI 对话节点组成。
 
-![](/imgs/flow-intro2.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/flow-intro2.png)
 
 执行流程如下：
 1. 用户输入问题后，【流程开始】节点执行，用户问题被保存。
@@ -37,7 +37,7 @@ FastGPT 从 V4 版本开始采用新的交互方式来构建 AI 应用。使用�
 
 每个节点会包含 3 个核心部分：输入、输出和触发器。
 
-   ![](/imgs/flow-intro3.png)
+   ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/flow-intro3.png)
    
    - AI模型、提示词、聊天记录、用户问题，知识库引用为输入，节点的输入可以是手动输入也可以是变量引用，变量引用的范围包括“全局变量”和之前任意一个节点的输出。
    - 新的上下文和AI回复内容为输出，输出可以被之后任意节点变量引用。
@@ -49,7 +49,7 @@ FastGPT的工作流从【流程开始】节点开始执行，可以理解为从�
 
 下面我们来看下，工作流是如何运行的，以及每个节点何时被触发执行。
 
-   ![](/imgs/flow-intro1.png)
+   ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/flow-intro1.png)
 
 如上图所示节点会“被连接”也会“连接其他节点”，我们称“被连接”的那根线为前置线，“连接其他节点的线”为后置线。上图例子中【知识库搜索】模块左侧有一根前置线，右侧有一根后置线。而【AI对话】节点只有左侧一根前置线。
 

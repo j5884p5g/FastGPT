@@ -11,13 +11,13 @@ weight: 404
 
 |                       |                       |
 | --------------------- | --------------------- |
-| ![](/imgs/feishuwebhook1.webp) | ![](/imgs/feishuwebhook2.webp) |
+| ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/feishuwebhook1.webp) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/feishuwebhook2.webp) |
 
 ## 1. 准备飞书机器人
 
 |                       |                       | |
 | --------------------- | --------------------- |--------------------- |
-| ![](/imgs/feishuwebhook3.png) | ![](/imgs/feishuwebhook4.webp) |![](/imgs/feishuwebhook5.png) |
+| ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/feishuwebhook3.png) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/feishuwebhook4.webp) |![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/feishuwebhook5.png) |
 
 ## 2. 导入编排代码
 

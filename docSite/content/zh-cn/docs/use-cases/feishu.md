@@ -19,7 +19,7 @@ weight: 503
 
 依次选择应用 -> 「API 访问」，然后点击「API 密钥」来创建密钥。 [参考这篇文章](/docs/use-cases/openapi/)
 
-![](/imgs/fastgpt-api.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/fastgpt-api.png)
 
 ## 2. 部署飞书服务
 
@@ -29,7 +29,7 @@ weight: 503
 
 参考环境变量配置：
 
-![](/imgs/feishu-env.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/feishu-env.png)
 
 FastGPT 集成**重点参数：**
 
@@ -67,4 +67,4 @@ API_URL=https://api.fastgpt.in/api/openapi
 
 私聊机器人，或者群里艾特它，就可以基于 FastGPT 的应用进行回答啦
 
-![](/imgs/feishu-res.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/feishu-res.png)

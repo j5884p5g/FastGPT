@@ -7,7 +7,7 @@ toc: true
 weight: 105
 ---
 
-![](/imgs/webSync1.jpg)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/webSync1.jpg)
 
 该功能目前仅向商业版用户开放。
 
@@ -25,24 +25,24 @@ curl https://doc.fastgpt.in/docs/intro/
 
 ### 1. 新建知识库，选择 Web 站点同步
 
-![](/imgs/webSync2.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/webSync2.png)
 
-![](/imgs/webSync3.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/webSync3.png)
 
 ### 2. 点击配置站点信息
 
-![](/imgs/webSync4.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/webSync4.png)
 
 ### 3. 填写网址和选择器
 
-![](/imgs/webSync5.jpg)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/webSync5.jpg)
 
 好了， 现在点击开始同步，静等系统自动抓取网站信息即可。
 
 
 ## 创建应用，绑定知识库
 
-![](/imgs/webSync6.webp)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/webSync6.webp)
 
 ## 选择器如何使用
 
@@ -50,9 +50,9 @@ curl https://doc.fastgpt.in/docs/intro/
 
 ### 首先打开浏览器调试面板（通常是 F12，或者【右键 - 检查】）
 
-![](/imgs/webSync7.webp)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/webSync7.webp)
 
-![](/imgs/webSync8.webp)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/webSync8.webp)
 
 ### 输入对应元素的选择器
 
@@ -63,7 +63,7 @@ curl https://doc.fastgpt.in/docs/intro/
 
 除了属性选择器，常见的还有类和ID选择器。例如：
 
-![](/imgs/webSync9.webp)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/webSync9.webp)
 
 上图 class 里的是类名（可能包含多个类名，都是空格隔开的，选择一个即可），选择器可以为：**`.docs-content`**
 
@@ -71,7 +71,7 @@ curl https://doc.fastgpt.in/docs/intro/
 
 在开头的演示中，我们对 FastGPT 文档是使用了多选择器的方式来选择，通过逗号隔开了两个选择器。
 
-![](/imgs/webSync10.webp)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/webSync10.webp)
 
 我们希望选中上图两个标签中的内容，此时就需要两组选择器。一组是：`.docs-content .mb-0.d-flex`，含义是 `docs-content` 类下同时包含 `mb-0`和`d-flex` 两个类的子元素；
 

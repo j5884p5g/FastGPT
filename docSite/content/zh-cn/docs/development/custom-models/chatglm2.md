@@ -55,7 +55,7 @@ ChatGLM2-6B 是开源中英双语对话模型 ChatGLM-6B 的第二代版本，�
 
 启动成功后应该会显示如下地址：
 
-![](/imgs/chatglm2.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/chatglm2.png)
 
 > 这里的 `http://0.0.0.0:6006` 就是连接地址。
 
@@ -77,7 +77,7 @@ ChatGLM2-6B 是开源中英双语对话模型 ChatGLM-6B 的第二代版本，�
 
 为 chatglm2 添加一个渠道，参数如下：
 
-![](/imgs/model-m3e1.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/model-m3e1.png)
 
 这里我填入 chatglm2 作为语言模型
 

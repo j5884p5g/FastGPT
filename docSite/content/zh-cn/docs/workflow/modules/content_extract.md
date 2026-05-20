@@ -15,7 +15,7 @@ weight: 352
 - function_call 模块
 - 核心模块
 
-![](/imgs/extract1.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/extract1.png)
 
 ## 功能
 

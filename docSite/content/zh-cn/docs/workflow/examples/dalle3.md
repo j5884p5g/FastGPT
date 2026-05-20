@@ -9,7 +9,7 @@ weight: 404
 
 |                       |                       |
 | --------------------- | --------------------- |
-| ![](/imgs/demo-dalle1.webp) | ![](/imgs/demo-dalle2.webp) |
+| ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/demo-dalle1.webp) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/demo-dalle2.webp) |
 
 ## OpenAI Dalle3 接口
 

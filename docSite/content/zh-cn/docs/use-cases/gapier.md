@@ -11,7 +11,7 @@ FastGPT V4.7版本加入了工具调用，可以兼容 GPTs 的 Actions。这意
 
 Gapier 是一个在线 GPTs Actions工具，提供了50多种现成工具，并且每天有免费额度进行测试，方便用户试用，官方地址为：[https://gapier.com/](https://gapier.com/)。
 
-![](/imgs/gapierToolResult1.webp)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/gapierToolResult1.webp)
 
 现在，我们开始把 Gapier 的工具导入到 FastGPT 中。
 
@@ -19,13 +19,13 @@ Gapier 是一个在线 GPTs Actions工具，提供了50多种现成工具，并�
 
 | Step1 | Step2 | Step3 |
 | --- | --- | --- |
-| ![](/imgs/gapierTool1.png) | ![](/imgs/gapierTool2.png) | 登录[Gapier](https://gapier.com/) 复制相关参数 <br> ![](/imgs/gapierTool3.png) |
+| ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/gapierTool1.png) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/gapierTool2.png) | 登录[Gapier](https://gapier.com/) 复制相关参数 <br> ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/gapierTool3.png) |
 | Step4 | Step5 | Step6 |
-| 自定义请求头: Authorization<br>请求值: Bearer 复制的key <br> ![](/imgs/gapierTool4.png) | ![](/imgs/gapierTool5.png) | ![](/imgs/gapierTool6.png) |
+| 自定义请求头: Authorization<br>请求值: Bearer 复制的key <br> ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/gapierTool4.png) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/gapierTool5.png) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/gapierTool6.png) |
 
 创建完后，如果需要变更，无需重新创建，只需要修改对应参数即可，会自动做差值比较更新。
 
-![](/imgs/gapierTool7.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/gapierTool7.png)
 
 ## 2. 应用绑定工具
 
@@ -33,19 +33,19 @@ Gapier 是一个在线 GPTs Actions工具，提供了50多种现成工具，并�
 
 | Step1 | Step2 |
 | --- | --- | --- |
-| ![](/imgs/gapierTool8.png) | ![](/imgs/gapierTool9.webp) |
+| ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/gapierTool8.png) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/gapierTool9.webp) |
 | Step3 | Step4 |
-| ![](/imgs/gapierTool10.webp) | ![](/imgs/gapierTool11.png) |
+| ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/gapierTool10.webp) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/gapierTool11.png) |
 
 ### 高级编排
 
 | Step1 | Step2 |
 | --- | --- | --- |
-| ![](/imgs/gapierTool12.webp) | ![](/imgs/gapierTool13.webp) |
+| ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/gapierTool12.webp) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/gapierTool13.webp) |
 | Step3 | Step4 |
-| ![](/imgs/gapierTool14.webp) | ![](/imgs/gapierTool15.webp) |
+| ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/gapierTool14.webp) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/gapierTool15.webp) |
 
-![](/imgs/gapierTool16.webp)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/gapierTool16.webp)
 
 ## 3. 工具调用说明
 
@@ -57,4 +57,4 @@ Gapier 是一个在线 GPTs Actions工具，提供了50多种现成工具，并�
 
 线上版用户，可以在模型选择时，看到是否支持函数调用的标识。
 
-![](/imgs/gapierTool17.webp)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/gapierTool17.webp)

@@ -32,17 +32,17 @@ FastGPT 升级包括两个步骤：
 
 1. 打开 [Sealos Cloud](https://cloud.sealos.io/)， 找到桌面上的应用管理
    
-![](/imgs/updateImageSealos1.jpg)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/updateImageSealos1.jpg)
 
 2. 选择对应的应用 - 点击右边三个点 - 变更
 
-![](/imgs/updateImageSealos2.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/updateImageSealos2.png)
 
 3. 修改镜像 - 确认变更
 
     如果要修改配置文件，可以拉到下面的`配置文件`进行修改。
 
-![](/imgs/updateImageSealos3.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/updateImageSealos3.png)
 
 ## Docker-Compose 修改镜像
 
@@ -66,7 +66,7 @@ docker-compose up -d
 
 Sealos 中，你可以在下图中找到你的域名：
 
-![](/imgs/updateImageSealos4.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/updateImageSealos4.png)
 
 
 ### 如何获取 rootkey

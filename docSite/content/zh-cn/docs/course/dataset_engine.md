@@ -36,7 +36,7 @@ FastGPT 采用了 RAG 中的 Embedding 方案构建知识库，要使用好 Fast
 
 在 FastGPT 中，整个知识库由库、集合和数据 3 部分组成。集合可以简单理解为一个`文件`。一个`库`中可以包含多个`集合`，一个`集合`中可以包含多组`数据`。最小的搜索单位是`库`，也就是说，知识库搜索时，是对整个`库`进行搜索，而集合仅是为了对数据进行分类管理，与搜索效果无关。（起码目前还是）
 
-![](/imgs/dataset_tree.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/dataset_tree.png)
 
 ### 向量存储结构
 
@@ -46,7 +46,7 @@ FastGPT 采用了`PostgresSQL`的`PG Vector`插件作为向量检索器，索引
 
 在`PostgresSQL`的表中，设置一个`vector`字段用于存储向量。在检索时，会先召回向量，再根据向量的ID，去`MongoDB`中寻找原数据内容，如果对应了同一组原数据，则进行合并，向量得分取最高得分。
 
-![](/imgs/datasetSetting1.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/datasetSetting1.png)
 
 ### 多向量的目的和使用方式
 
@@ -63,13 +63,13 @@ FastGPT 采用了`PostgresSQL`的`PG Vector`插件作为向量检索器，索引
 3. 通过`RRF`合并方式，综合多个渠道的检索效果。
 4. 通过`Rerank`来二次排序，提高精度。
 
-![](/imgs/dataset_search_process.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/dataset_search_process.png)
 
 
 ## 搜索参数
 | | | |
 | --- |---| --- |
-|![](/imgs/dataset_search_params1.png)| ![](/imgs/dataset_search_params2.png) | ![](/imgs/dataset_search_params3.png) |
+|![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/dataset_search_params1.png)| ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/dataset_search_params2.png) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/dataset_search_params3.png) |
 
 ### 搜索模式
 
@@ -125,11 +125,11 @@ FastGPT 会使用 `RRF` 对重排结果、向量搜索结果、全文检索结�
 
 在搜索的过程中，尤其是连续对话的搜索，我们通常会发现后续的问题难以搜索到合适的内容，其中一个原因是知识库搜索只会使用“当前”的问题去执行。看下面的例子：
 
-![](/imgs/coreferenceResolution2.webp)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/coreferenceResolution2.webp)
 
 用户在提问“第二点是什么”的时候，只会去知识库里查找“第二点是什么”，压根查不到内容。实际上需要查询的是“QA结构是什么”。因此我们需要引入一个【问题优化】模块，来对用户当前的问题进行补全，从而使得知识库搜索能够搜索到合适的内容。使用补全后效果如下：
 
-![](/imgs/coreferenceResolution3.webp)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/coreferenceResolution3.webp)
 
 #### 实现方式
 

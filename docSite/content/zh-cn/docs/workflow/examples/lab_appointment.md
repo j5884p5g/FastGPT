@@ -9,8 +9,8 @@ weight: 403
 
 |                       |                       |
 | --------------------- | --------------------- |
-| ![](/imgs/demo-appointment1.webp) | ![](/imgs/demo-appointment2.webp) |
-| ![](/imgs/demo-appointment3.webp) | ![](/imgs/demo-appointment4.webp) |
+| ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/demo-appointment1.webp) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/demo-appointment2.webp) |
+| ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/demo-appointment3.webp) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/demo-appointment4.webp) |
 
 
 
@@ -24,7 +24,7 @@ weight: 403
 
 ## 2. 工具调用
 
-![](/imgs/demo-appointment5.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/demo-appointment5.png)
 
 背景知识中，引导模型调用工具去执行不通的操作。
 
@@ -34,7 +34,7 @@ weight: 403
 
 ## 3. HTTP 模块
 
-![](/imgs/demo-appointment6.jpg)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/demo-appointment6.jpg)
 
 HTTP模块中，需要设置 3 个工具参数：
 

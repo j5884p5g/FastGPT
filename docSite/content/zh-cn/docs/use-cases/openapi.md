@@ -15,7 +15,7 @@ weight: 505
 密钥需要自己保管好，一旦关闭就无法再复制密钥，只能创建新密钥再复制。
 {{% /alert %}}
 
-![](/imgs/fastgpt-api.jpg)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/fastgpt-api.jpg)
 
 {{% alert icon="🍅" context="success" %}}
 Tips: 安全起见，你可以设置一个额度或者过期时间，放置 key 被滥用。
@@ -31,8 +31,8 @@ OPENAI_API_KEY = 上一步获取到的秘钥
 
 **[ChatGPT Next Web](https://github.com/Yidadaa/ChatGPT-Next-Web) 示例：**
 
-![](/imgs/chatgptnext.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/chatgptnext.png)
 
 **[ChatGPT Web](https://github.com/Chanzhaoyu/chatgpt-web) 示例：**
 
-![](/imgs/chatgptweb.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/chatgptweb.png)

@@ -8,7 +8,7 @@ weight: 355
 ---
 
 
-![](/imgs/laf1.webp)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/laf1.webp)
 
 ## 介绍
 
@@ -27,7 +27,7 @@ Laf 提供了 PAT(访问凭证) 来实现 Laf 平台外的快捷登录，可以�
 
 填入 PAT 验证后，选择需要绑定的应用（应用需要是 Running 状态），即可调用该应用下的云函数。
 
-![](/imgs/laf2.webp)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/laf2.webp)
 
 ## 编写云函数
 
@@ -83,13 +83,13 @@ export default async function (ctx: FunctionContext): Promise<IResponse> {
 
 具体操作可以是，进入 Laf 的函数页面，新建函数（注意 fastgpt 只会调用 post 请求的函数），然后复制上面的代码或者点击更多模板搜索“fastgpt”，使用下面的模板
 
-![](/imgs/laf3.webp)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/laf3.webp)
 
 ## FastGPT 中使用
 
 在选择函数后，可以通过点击“同步参数”，自动同步云函数的参数到 FastGPT 中。当然也可以手动添加，手动修改后的参数不会被“同步参数”修改。
 
-![](/imgs/laf4.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/laf4.png)
 
 ## 使用注意事项
 

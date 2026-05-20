@@ -86,7 +86,7 @@ Xinference 启动之后，在浏览器中输入: `http://127.0.0.1:9997`，我�
 
 打开“Launch Model”标签，搜索到 qwen-chat，选择模型启动的相关参数，然后点击模型卡片左下方的小火箭🚀按钮，就可以部署该模型到 Xinference。 默认 Model UID 是 qwen-chat（后续通过将通过这个 ID 来访问模型）。
 
-![](/imgs/xinference-launch-model.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/xinference-launch-model.png)
 
 当你第一次启动 Qwen 模型时，Xinference 会从 HuggingFace 下载模型参数，大概需要几分钟的时间。Xinference 将模型文件缓存在本地，这样之后启动时就不需要重新下载了。 Xinference 还支持从其他模型站点下载模型文件，例如 [modelscope](https://inference.readthedocs.io/en/latest/models/sources/sources.html)。
 
@@ -106,7 +106,7 @@ One API 的部署和接入请参考[这里](/docs/development/one-api/)。
 
 为 qwen1.5-chat 添加一个渠道，这里的 Base URL 需要填 Xinference 服务的端点，并且注册 qwen-chat (模型的 UID) 。
 
-![](/imgs/one-api-add-xinference-models.jpg)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/one-api-add-xinference-models.jpg)
 
 可以使用以下命令进行测试：
 
@@ -175,7 +175,7 @@ curl --location --request POST 'https://<oneapi_url>/v1/chat/completions' \
 
 然后重启 FastGPT 就可以在应用配置中选择 Qwen 模型进行对话：
 
-![](/imgs/fastgpt-list-models.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/fastgpt-list-models.png)
 
 ---
 

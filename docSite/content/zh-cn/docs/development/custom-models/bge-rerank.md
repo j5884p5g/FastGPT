@@ -66,7 +66,7 @@ python app.py
 
 启动成功后应该会显示如下地址：
 
-![](/imgs/rerank1.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/rerank1.png)
 
 > 这里的 `http://0.0.0.0:6006` 就是连接地址。
 

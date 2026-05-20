@@ -13,7 +13,7 @@ weight: 351
 - 触发执行
 - 核心模块
 
-![](/imgs/aichat.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/aichat.png)
 
 ## 参数说明
 
@@ -23,9 +23,9 @@ weight: 351
 
 点击AI模型后，可以配置模型的相关参数。
 
-![](/imgs/aichat02.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/aichat02.png)
 
-![](/imgs/aichat2.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/aichat2.png)
 
 
 

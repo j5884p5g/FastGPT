@@ -15,7 +15,7 @@ weight: 358
 - 触发执行
 - function_call 模块
 
-![](/imgs/cq1.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/cq1.png)
 
 ## 功能
 

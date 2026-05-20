@@ -9,7 +9,7 @@ weight: 707
 
 ## 部署架构图
 
-![](/imgs/sealos-fastgpt.webp)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/sealos-fastgpt.webp)
 
 
 {{% alert icon="🤖" context="success" %}}
@@ -161,7 +161,7 @@ curl -o docker-compose.yml https://raw.githubusercontent.com/labring/FastGPT/mai
 {{< tab tabName="Zilliz版本" >}}
 {{< markdownify >}}
 
-![zilliz_key](/imgs/zilliz_key.png)
+![zilliz_key](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/zilliz_key.png)
 
 {{% alert icon="🤖" context="success" %}}
 

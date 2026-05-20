@@ -14,7 +14,7 @@ weight: 363
 - 触发执行
 - 手动配置
 
-![](/imgs/string.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/string.png)
 
 
 ## 功能

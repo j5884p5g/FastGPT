@@ -13,4 +13,4 @@ weight: 356
 - 无输入
 - 自动执行
 
-![](/imgs/chatinput.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/chatinput.png)

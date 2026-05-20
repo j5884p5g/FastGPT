@@ -18,8 +18,8 @@ weight: 354
 
 |                       |                       |
 | --------------------- | --------------------- |
-| ![](/imgs/customfeedback1.jpg) | ![](/imgs/customfeedback2.jpg) |
-| ![](/imgs/customfeedback3.jpg) | ![](/imgs/customfeedback4.jpg) |
+| ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/customfeedback1.jpg) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/customfeedback2.jpg) |
+| ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/customfeedback3.jpg) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/customfeedback4.jpg) |
 
 
 ## 介绍

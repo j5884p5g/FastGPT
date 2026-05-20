@@ -7,7 +7,7 @@ toc: true
 weight: 350
 ---
 
-![](/imgs/questionGuide.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/questionGuide.png)
 
 ## 什么是自定义问题引导
 

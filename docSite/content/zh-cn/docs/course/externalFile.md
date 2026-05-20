@@ -13,7 +13,7 @@ weight: 107
 
 |                       |                       | |
 | --------------------- | --------------------- | --------------------- |
-| ![](/imgs/external_file0.png) | ![](/imgs/external_file1.png) | ![](/imgs/external_file2.png) | 
+| ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/external_file0.png) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/external_file1.png) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/external_file2.png) | 
 
 
 ## 导入参数说明

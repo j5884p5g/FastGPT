@@ -27,7 +27,7 @@ FastGPT 默认使用了 OpenAI 的 LLM 模型和向量模型，如果想要私�
 
 为 chatglm2 和 m3e-large 各添加一个渠道，参数如下：
 
-![](/imgs/model-m3e1.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/model-m3e1.png)
 
 这里我填入 m3e 作为向量模型，chatglm2 作为语言模型
 
@@ -100,18 +100,18 @@ M3E 模型的使用方法如下：
 
    注意，一旦选择后，知识库将无法修改向量模型。
    
-   ![](/imgs/model-m3e2.png)
+   ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/model-m3e2.png)
 
 2. 导入数据
 3. 搜索测试
 
-   ![](/imgs/model-m3e3.png)
+   ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/model-m3e3.png)
 
 4. 应用绑定知识库
 
    注意，应用只能绑定同一个向量模型的知识库，不能跨模型绑定。并且，需要注意调整相似度，不同向量模型的相似度（距离）会有所区别，需要自行测试实验。
    
-   ![](/imgs/model-m3e4.png)
+   ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/model-m3e4.png)
 
 chatglm2 模型的使用方法如下：
 模型选择 chatglm2 即可

@@ -14,7 +14,7 @@ weight: 355
 - 触发执行
 - 核中核模块
 
-![](/imgs/http1.jpg)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/http1.jpg)
 
 ## 介绍
 

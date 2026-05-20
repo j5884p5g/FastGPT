@@ -7,7 +7,7 @@ toc: true
 weight: 356
 ---
 
-![](/imgs/flow-tool1.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/flow-tool1.png)
 
 ## 什么是工具
 
@@ -39,13 +39,13 @@ weight: 356
 
 在支持`函数调用`的模型中，可以一次性调用多个工具，调用逻辑如下：
 
-![](/imgs/flow-tool2.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/flow-tool2.png)
 
 ## 怎么用
 
 | 有工具调用模块 | 无工具调用模块 |
 | --- | --- |
-| ![](/imgs/flow-tool3.png) | ![](/imgs/flow-tool4.png) |
+| ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/flow-tool3.png) | ![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/flow-tool4.png) |
 
 高级编排中，托动工具调用的连接点，可用的工具头部会出现一个菱形，可以将它与工具调用模块底部的菱形相连接。
 

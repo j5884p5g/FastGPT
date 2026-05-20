@@ -7,9 +7,9 @@ toc: true
 weight: 401
 ---
 
-![](/imgs/demo-fix-evidence1.jpg)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/demo-fix-evidence1.jpg)
 
-![](/imgs/demo-fix-evidence2.jpg)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/demo-fix-evidence2.jpg)
 
 
 如上图，可以通过指定回复编排一个固定的开头和结尾内容。

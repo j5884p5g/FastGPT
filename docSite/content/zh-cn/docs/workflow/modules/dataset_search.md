@@ -17,7 +17,7 @@ weight: 357
 - 触发执行
 - 核心模块
 
-![](/imgs/flow-dataset1.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/flow-dataset1.png)
 
 ## 参数说明
 

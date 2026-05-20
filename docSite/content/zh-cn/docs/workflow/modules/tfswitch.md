@@ -13,7 +13,7 @@ weight: 362
 - 有外部输入
 - 触发执行
 
-![](/imgs/judgement1.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/judgement1.png)
 
 ## 功能
 

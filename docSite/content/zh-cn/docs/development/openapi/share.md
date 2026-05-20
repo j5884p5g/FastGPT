@@ -36,12 +36,12 @@ weight: 860
 
 ### 触发流程
 
-![](/imgs/sharelink_process.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/sharelink_process.png)
 
 ## 配置教程
 ### 1. 配置身份校验地址
 
-![](/imgs/share-setlink.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/share-setlink.png)
 
 配置校验地址后，在每次分享链接使用时，都会向对应的地址发起校验和上报请求。
 
@@ -296,7 +296,7 @@ type ResponseType = {
 
 ### 1. 创建3个Laf接口
 
-![](/imgs/share-auth1.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/share-auth1.png)
 
 
 
@@ -383,7 +383,7 @@ export default async function (ctx: FunctionContext) {
 
 我们随便复制3个地址中一个接口: `https://d8dns0.laf.dev/shareAuth/finish`, 去除`/shareAuth/finish`后填入`身份校验`:`https://d8dns0.laf.dev`
 
-![](/imgs/share-auth2.jpg)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/share-auth2.jpg)
 
 ### 3. 修改分享链接参数
 

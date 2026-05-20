@@ -9,7 +9,7 @@ weight: 706
 
 ## 部署架构图
 
-![](/imgs/sealos-fastgpt.webp)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/sealos-fastgpt.webp)
 
 ## 多模型支持
 
@@ -25,11 +25,11 @@ Sealos 的服务器在国外，不需要额外处理网络问题，无需服务�
 
 由于需要部署数据库，部署完后需要等待 2~4 分钟才能正常访问。默认用了最低配置，首次访问时会有些慢。
 
-![](/imgs/sealos1.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/sealos1.png)
 
 点击 Sealos 提供的外网地址即可打开 FastGPT 的可视化界面。
 
-![](/imgs/sealos2.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/sealos2.png)
 
 ### 登录
 
@@ -43,7 +43,7 @@ Sealos 的服务器在国外，不需要额外处理网络问题，无需服务�
 
 在`应用管理`中，选中 FastGPT，点击变更，可以看到对应的环境变量和配置文件。
 
-![](/imgs/fastgptonsealos1.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/fastgptonsealos1.png)
 
 {{% alert icon="🤖 " context="success" %}}
 在 Sealos 上，FastGPT 一共运行了 1 个服务和 2 个数据库，如暂停和删除请注意数据库一同操作。（你可以白天启动，晚上暂停它们，省钱大法）
@@ -59,7 +59,7 @@ Sealos 的服务器在国外，不需要额外处理网络问题，无需服务�
 
 FastGPT 商业版共包含了2个应用（fastgpt, fastgpt-plus）和2个数据库，使用多 Api Key 时候需要安装 OneAPI（一个应用和一个数据库），总计3个应用和3个数据库。
 
-![](/imgs/onSealos1.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/onSealos1.png)
 
 点击右侧的详情，可以查看对应应用的详细信息。
 
@@ -76,7 +76,7 @@ FastGPT 商业版共包含了2个应用（fastgpt, fastgpt-plus）和2个数据�
 4. 点击对应应用右边3个点，变更。或者点详情后右上角的变更。
 5. 修改镜像的版本号
 
-![](/imgs/onsealos2.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/onsealos2.png)
 
 6. 点击变更/重启，会自动拉取最新镜像进行更新
 7. 执行对应版本的初始化脚本(如果有)
@@ -85,19 +85,19 @@ FastGPT 商业版共包含了2个应用（fastgpt, fastgpt-plus）和2个数据�
 
 打开对应的应用，点击外网访问地址。
 
-![](/imgs/onsealos3.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/onsealos3.png)
 
 ### 配置自定义域名
 
 点击对应应用的变更->点击自定义域名->填写域名-> 操作域名 Cname -> 确认 -> 确认变。
 
-![](/imgs/onsealos4.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/onsealos4.png)
 
 ### 如何修改配置文件
 
 打开 Sealos 的应用管理 -> 找到对应的应用 -> 变更 -> 往下拉到高级配置，里面有个配置文件 -> 新增或点击对应的配置文件可以进行编辑 -> 点击右上角确认变。
 
-![](/imgs/onsealos5.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/onsealos5.png)
 
 [配置文件参考](https://doc.fastgpt.in/docs/development/configuration/)
 
@@ -113,15 +113,15 @@ HOME_URL=/app/list
 
 SYSTEM_FAVICON 可以是一个网络地址
 
-![](/imgs/onsealos6.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/onsealos6.png)
 
 ### 挂载logo
 目前暂时无法 把浏览器上的logo替换。仅支持svg，待后续可视化做了后可以全部替换。
 新增一个挂载文件，文件名为：/app/projects/app/public/icon/logo.svg ，值为 svg 对应的值。
 
-![](/imgs/onsealos7.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/onsealos7.png)
 
-![](/imgs/onsealos8.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/onsealos8.png)
 
 ### 管理后台(已合并到plus)
 

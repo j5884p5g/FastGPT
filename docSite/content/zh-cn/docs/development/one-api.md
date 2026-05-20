@@ -15,7 +15,7 @@ weight: 708
 
 可以把 One API 当做一个网关。
 
-![](/imgs/sealos-fastgpt.webp)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/sealos-fastgpt.webp)
 
 ## 部署
 
@@ -41,7 +41,7 @@ SqlLite 版本不支持多实例，适合个人小流量使用，但是价格非
 
 **2. 打开 AppLaunchpad(应用管理) 工具**
 
-![step1](/imgs/oneapi-step1.webp)
+![step1](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/oneapi-step1.webp)
 
 **3. 点击创建新应用**
 
@@ -49,10 +49,10 @@ SqlLite 版本不支持多实例，适合个人小流量使用，但是价格非
 
 镜像：ghcr.io/songquanpeng/one-api:latest
 
-![step2](/imgs/oneapi-step2.png)
+![step2](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/oneapi-step2.png)
 打开外网访问开关后，Sealos 会自动分配一个可访问的地址，不需要自己配置。
 
-![step3](/imgs/oneapi-step3.png)
+![step3](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/oneapi-step3.png)
 填写完参数后，点击右上角部署即可。环境变量：
 
 ```
@@ -81,18 +81,18 @@ BATCH_UPDATE_INTERVAL=60
 ### 1. 登录 One API
 
 打开 【One API 应用详情】，找到访问地址：
-![step4](/imgs/oneapi-step4.png)
+![step4](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/oneapi-step4.png)
 
 登录 One API
-![step5](/imgs/oneapi-step5.png)
+![step5](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/oneapi-step5.png)
 
 ### 2. 创建渠道和令牌
 
 在 One API 中添加对应渠道，直接点击 【添加基础模型】，不要遗漏了向量模型（Embedding）
-![step6](/imgs/oneapi-step6.png)
+![step6](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/oneapi-step6.png)
 
 创建一个令牌
-![step7](/imgs/oneapi-step7.png)
+![step7](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/oneapi-step7.png)
 
 ### 3. 修改账号余额
 
@@ -115,7 +115,7 @@ CHAT_API_KEY=sk-xxxxxx
 
 ### 1. One API 添加对应模型渠道
 
-![](/imgs/oneapi-demo1.png)
+![](https://cdn.jsdelivr.net/gh/yangchuansheng/fastgpt-imgs@main/imgs/oneapi-demo1.png)
 
 ### 2. 修改 FastGPT 配置文件
 
